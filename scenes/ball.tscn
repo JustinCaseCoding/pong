@@ -12,7 +12,7 @@ offset_left = -10.0
 offset_top = -10.0
 offset_right = 10.0
 offset_bottom = 10.0
-color = Color(0.30765572, 0.48952013, 1.92523e-07, 1)
+color = Color(0.30588236, 0.49019608, 0, 1)
 
 [node name="cshape2d" type="CollisionShape2D" parent="." unique_id=88253123]
 shape = SubResource("RectangleShape2D_n1dj2")

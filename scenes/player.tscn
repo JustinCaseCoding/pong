@@ -13,7 +13,7 @@ offset_left = -6.0
 offset_top = -31.0
 offset_right = 6.0
 offset_bottom = 30.0
-color = Color(0.740269, 0.40693367, 0.1888715, 1)
+color = Color(0.7411765, 0.40784314, 0.1882353, 1)
 
 [node name="cshape2d" type="CollisionShape2D" parent="." unique_id=584643871]
 position = Vector2(0, -0.5)
