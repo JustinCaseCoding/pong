@@ -6,7 +6,7 @@ const SPEED = 400.0
 func _ready() -> void:
 	print("[DEBUG PROCESS: scene 'player.tscn' is ready.]")
 
-func _physics_process(delta: float) -> void:
+func _physics_process(_delta: float) -> void:
 	var direction := Input.get_axis("ui_up", "ui_down")
 	if Input.is_action_just_pressed("ui_up") or Input.is_action_just_pressed("ui_down"):
 		print("[DEBUG PROCESS: input was processed.]")
