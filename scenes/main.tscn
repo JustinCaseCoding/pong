@@ -1,5 +1,8 @@
 [gd_scene format=3 uid="uid://8wkqnvs0p2uc"]
 
+[ext_resource type="Script" uid="uid://dhkfvsy0xqrk4" path="res://scenes/main.gd" id="1_0wfyh"]
+[ext_resource type="PackedScene" uid="uid://qet1tfjqc86l" path="res://scenes/player.tscn" id="1_o5qli"]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sgp6g"]
 size = Vector2(1152, 32)
 
@@ -7,6 +10,10 @@ size = Vector2(1152, 32)
 size = Vector2(1152, 34)
 
 [node name="node2d" type="Node2D" unique_id=133724657]
+script = ExtResource("1_0wfyh")
+
+[node name="cbody2d" parent="." unique_id=351159805 instance=ExtResource("1_o5qli")]
+position = Vector2(90, 330)
 
 [node name="top_c" type="StaticBody2D" parent="." unique_id=452111610]
 
