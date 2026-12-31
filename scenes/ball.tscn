@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://bkgsgplmdrdk4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n1dj2"]
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1001868354]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=591925293]
+offset_left = -10.0
+offset_top = -10.0
+offset_right = 10.0
+offset_bottom = 10.0
+color = Color(0.30765572, 0.48952013, 1.92523e-07, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=88253123]
+shape = SubResource("RectangleShape2D_n1dj2")
+debug_color = Color(0.61202735, 7.219613e-08, 0.31998116, 0.41960785)
