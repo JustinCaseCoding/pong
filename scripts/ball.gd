@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-const SPEED = 400.0
+const SPEED = 100.0
 
 func _ready() -> void:
 	print("[DEBUG PROCESS: scene 'ball.tscn' is ready.]")
@@ -12,7 +12,7 @@ func _physics_process(delta: float) -> void:
 	if collision:
 		velocity = velocity.bounce(collision.get_normal())
 		if collision.get_collider() is CharacterBody2D:
-			velocity.y += randf_range(-150.0, 150.0)
+			velocity.y += randf_range(-100.0, 100.0)
 			velocity = velocity.normalized() * SPEED
 			
 		print("[DEBUG PROCESS: ball collision processed: 'velocity.bounce'.]") # bouncyyyyyyy

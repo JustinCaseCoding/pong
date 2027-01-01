@@ -5,6 +5,9 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_n1dj2"]
 
 [node name="cbody2d" type="CharacterBody2D" unique_id=1001868354]
+collision_layer = 2
+collision_mask = 3
+motion_mode = 1
 script = ExtResource("1_7s4qf")
 
 [node name="ball" type="ColorRect" parent="." unique_id=591925293]
