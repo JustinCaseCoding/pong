@@ -11,9 +11,6 @@ size = Vector2(1152, 32)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_o5qli"]
 size = Vector2(1152, 34)
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_sugp2"]
-size = Vector2(20, 648)
-
 [node name="node2d" type="Node2D" unique_id=133724657]
 script = ExtResource("1_0wfyh")
 
@@ -38,9 +35,3 @@ shape = SubResource("RectangleShape2D_sgp6g")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="down_c" unique_id=1854446446]
 position = Vector2(576, 665)
 shape = SubResource("RectangleShape2D_o5qli")
-
-[node name="right_c" type="StaticBody2D" parent="." unique_id=1524495971]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="right_c" unique_id=246992913]
-position = Vector2(1162, 324)
-shape = SubResource("RectangleShape2D_sugp2")
